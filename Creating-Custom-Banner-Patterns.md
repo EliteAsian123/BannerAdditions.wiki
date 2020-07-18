@@ -24,3 +24,4 @@ Now that you are done registering the banner, it is time to create the textures.
 <br><br>
 Normally, you should only use grayscale colors as Minecraft will color the pattern texture depending on the dye color, but in this case I will leave it as is to show you it in game:
 <br><br>
+**TODO**
