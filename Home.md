@@ -1,0 +1,1 @@
+Welcome to the BannerAdditions wiki! Here you can learn how to make your own banner patterns.
