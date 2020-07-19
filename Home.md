@@ -1,1 +1,4 @@
-Welcome to the BannerAdditions wiki! Here you can learn how to make your own banner patterns.
+Welcome to the BannerAdditions wiki!
+
+# Pages
+- [Creating Custom Banner Patterns](../Creating-Custom-Banner-Patterns)
