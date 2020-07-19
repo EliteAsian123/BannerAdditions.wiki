@@ -40,4 +40,33 @@ If you added an item parameter in the JSON file, that should work as well!<br>
 <img src="https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/master/screenshots/tutorial_3.png">
 
 # Localization!
-You are very close to being done. You may notice that when applying a pattern, the description is weird.
+You may notice that when applying a pattern, the description of the banner is weird. This is because you didn't tell Minecraft what the banner pattern is called in English! In the `lang` folder of your resource pack, create a file named `en_us.json`. Open the file and add the following:
+```json
+{
+	"block.minecraft.banner.test.black": "Black Test Pattern",
+	"block.minecraft.banner.test.red": "Red Test Pattern",
+	"block.minecraft.banner.test.green": "Green Test Pattern",
+	"block.minecraft.banner.test.brown": "Brown Test Pattern",
+	"block.minecraft.banner.test.blue": "Blue Test Pattern",
+	"block.minecraft.banner.test.purple": "Purple Test Pattern",
+	"block.minecraft.banner.test.cyan": "Cyan Test Pattern",
+	"block.minecraft.banner.test.light_gray": "Light Gray Test Pattern",
+	"block.minecraft.banner.test.gray": "Gray Test Pattern",
+	"block.minecraft.banner.test.pink": "Pink Test Pattern",
+	"block.minecraft.banner.test.lime": "Lime Test Pattern",
+	"block.minecraft.banner.test.yellow": "Yellow Test Pattern",
+	"block.minecraft.banner.test.light_blue": "Light Blue Test Pattern",
+	"block.minecraft.banner.test.magenta": "Magenta Test Pattern",
+	"block.minecraft.banner.test.orange": "Orange Test Pattern",
+	"block.minecraft.banner.test.white": "White Test Pattern"
+}
+```
+This looks complicated, but if you look at it, it is basically the same thing over and over again. Minecraft splits each color of the pattern into different values, probably because some languages require that. Replace every `test` in `block.minecraft.banner.test.<color>` with the name of the JSON file that has the `hashname` and such in it. After that, replace all of the values (`White Test Pattern` etc.) with what you want the description of the banner to read.<br>
+<br>
+After you finish that, you are done! If you are running a server, make sure everyone has the resource pack or things like this will happen:<br>
+<br>
+<img src="https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/master/screenshots/tutorial_4.png"><br>
+<br>
+This will also happen if you take off the resource pack, so I recommend that you keep it on after you start using it.<br>
+<br>
+If you have any issues, create a issue on the [issues tab](https://github.com/EliteAsian123/BannerAdditions/issues), and I'll help you out as soon as I can!
