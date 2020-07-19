@@ -25,4 +25,19 @@ If you haven't already, go into the textures folder and create the folders for t
 <img src="https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/master/screenshots/tutorial_5.png" width="391"><br>
 <br>And here is the guide put onto a banner for reference:<br><br>
 <img src="https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/master/screenshots/tutorial_0.png" width="426">
-<img src="https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/master/screenshots/tutorial_1.png">
+<img src="https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/master/screenshots/tutorial_1.png"><br>
+<br>
+Now, use the template to create your banner pattern. Make sure it doesn't include color, as Minecraft will color the pattern for different dye colors. However, for this example I will use colors for demonstration purposes.<br>
+<br>
+For the shield texture, use [this](https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/master/screenshots/shield_template.png) template. Minecraft does use different textures for the banner and for the shield, so make sure they are as similar as possible.<br>
+<br>
+Once you are done that, the banner pattern should appear in the loom:<br>
+<br>
+<img src="https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/master/screenshots/tutorial_2.png"><br>
+<br>
+If you added an item parameter in the JSON file, that should work as well!<br>
+<br>
+<img src="https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/master/screenshots/tutorial_3.png">
+
+# Localization!
+You are very close to being done. You may notice that when applying a pattern, the description is weird.
