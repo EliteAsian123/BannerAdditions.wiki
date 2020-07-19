@@ -16,3 +16,6 @@ In the `banner_patterns` folder, create a JSON file. Make sure the name of the J
 	"shieldTexture": "banneradditions:entity/shield/test"
 }
 ```
+The `hashname` should be a shortened version of the name of the JSON file. In this case, `test` is already short so I'll just use that. Just like with the JSON file name, make sure that the `hashname` is completely unique, or weird things will happen. The `bannerTexture` value should be the path of the banner texture. If the path of the banner texture is `assets/banneradditions/textures/entity/banner/test.png`, drop the `assets/` and the `textures/`, leaving you with `banneradditions/entity/banner/test.png` and replace the `/` after `banneradditions` with a `:`. Also get rid of the `.png` at the end. You should end up with `banneradditions:entity/banner/test`. This is what you should put as the `bannerTexture` value. Do the exact same thing with `shieldTexture`, but instead of it being the banner pattern texture, replace it with the path of the shield pattern texture (as those are separate textures).<br>
+<br>
+Optionally, add a `item` parameter, which should be the id of the pattern item. Currently, BannerAdditions cannot add custom banner pattern items, but you can use any item you want with this.
