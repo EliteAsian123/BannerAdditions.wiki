@@ -21,4 +21,8 @@ The `hashname` should be a shortened version of the name of the JSON file. In th
 Optionally, add a `item` parameter, which should be the id of the pattern item. Currently, BannerAdditions cannot add custom banner pattern items, but you can use any item you want with this.
 
 # Creating a Banner Pattern Texture
-If you haven't already, go into the textures folder and create the folders for the `bannerTexture` and the `shieldTexture`. In my case, I created an `entity` folder in the `textures` folder, and put a `banner` and a `shield` folder in the `entity` folder. After this, download [this](https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/master/screenshots/banner_template.png) image and rename it to whatever you put in as the `bannerPattern` value.
+If you haven't already, go into the textures folder and create the folders for the `bannerTexture` and the `shieldTexture`. In my case, I created an `entity` folder in the `textures` folder, and put a `banner` and a `shield` folder in the `entity` folder. After this, download [this](https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/master/screenshots/banner_template.png) image and rename it to whatever you put in as the `bannerPattern` value. Here is a guide for the template:<br><br>
+<img src="https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/master/screenshots/tutorial_5.png" width="391"><br>
+<br>And here is the guide put onto a banner for reference:<br><br>
+<img src="https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/master/screenshots/tutorial_0.png" width="426">
+<img src="https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/master/screenshots/tutorial_1.png">
