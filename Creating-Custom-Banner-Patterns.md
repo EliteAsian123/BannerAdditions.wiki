@@ -2,11 +2,9 @@
 For creating custom banner patterns, you'll need to get BannerAdditions if you haven't all ready, you will need some experience on creating resource packs and data packs for Minecraft, some knowledge on JSON, and a painting/pixel art software that supports transparency (I use [Krita](https://krita.org/en/), but people also use [Paint.net](https://www.getpaint.net/)).<br>
 <br>
 I also recommend checking out the example resource pack [here](https://github.com/EliteAsian123/BannerAdditions/raw/master/screenshots/ExampleResourcePack%20(UNZIP%20ME!!!).zip), and the example data pack [here](https://github.com/EliteAsian123/BannerAdditions/raw/master/screenshots/ExampleDataPack%20(UNZIP%20ME!!!).zip).
-# Getting Started
-First you'll have to create a data pack (you can use the example data pack as a base if you want). After that, create an `data` folder. In the `data` folder, create a `banneradditions` folder. This folder can be named anything you want, but I recommend keeping it as `banneradditions`. In the `banneradditions` folder, create a folder named `banner_patterns`. This folder will contain information about the banner patterns.
 
 # Registering a Banner Pattern
-In the `banner_patterns` folder, create a JSON file. Make sure the name of the JSON file is unique (if it isn't, weird things may happen) and also make sure it ends in `.json`. For this example, I'll create a `test.json` file. Open the JSON file with a text editor (I use [Notepad++](https://notepad-plus-plus.org/)) and put in the following:
+First you'll have to create a data pack (you can use the example data pack as a base if you want). After that, create a `data` folder. In the `data` folder, create a `banneradditions` folder. This folder can be named anything you want, but I recommend keeping it as `banneradditions`. In the `banneradditions` folder, create a folder named `banner_patterns`. This folder will contain information about the banner patterns. In the `banner_patterns` folder, create a JSON file. Make sure the name of the JSON file is unique (if it isn't, weird things may happen) and also make sure it ends in `.json`. For this example, I'll create a `test.json` file. Open the JSON file with a text editor (I use [Notepad++](https://notepad-plus-plus.org/)) and put in the following:
 ```json
 {
 	"hashname": "test",
@@ -15,14 +13,14 @@ In the `banner_patterns` folder, create a JSON file. Make sure the name of the J
 	"shieldTexture": "banneradditions:test"
 }
 ```
-The `hashname` should be a shortened version of the name of the JSON file. In this case, `test` is already short so I'll just use that. Just like with the JSON file name, make sure that the `hashname` is completely unique, or weird things will happen. The `bannerTexture` value should be the name of the banner texture (minus the `.png`). Likewise, the `shieldTexture` should be the name of the banner texture (minus the `.png`).<br>
+The `hashname` should be a shortened version of the name of the JSON file. In this case, `test` is already short so I'll just use that (but, for example, in the case of `checkers`, `ch` is used). Just like with the JSON file name, make sure that the `hashname` is completely unique, or weird things will happen. The `bannerTexture` value should be the name of the banner texture (minus the `.png`). Likewise, the `shieldTexture` should be the name of the banner texture (minus the `.png`).<br>
 <br>
 Optionally, add an `item` parameter, which should be the id of the pattern item. Currently, BannerAdditions cannot add custom banner pattern items, but you can use any item you want with this.<br>
 <br>
-After you are finished with that, you have finished creating the data pack!
+After you are finished with that, you are done with the data pack!
 
 # Creating a Banner Pattern Texture
-Next, you'll have to make a resource pack. In the resource pack, create a `assets` folder. In the `assets` folder, create a `banneradditions` folder. Just like before, this folder can be named anything you want, but I recommend keeping it as `banneradditions`. In this folder, create a `lang` and a `textures` folder. Next, go into the `textures` folder and create the an `entity` folder. In the `entity` folder, create a `banner` and `shield` folder. After this, download [this](https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/master/screenshots/banner_template.png) image and rename it to whatever you put in as the `bannerTexture` value (minus the `banneradditions:`). Here is a guide for the template:<br><br>
+Next, you'll have to make a resource pack. In the resource pack, create a `assets` folder. In the `assets` folder, create a `banneradditions` folder. Just like before, this folder can be named anything you want, but I recommend keeping it as `banneradditions`. In this folder, create a `lang` and a `textures` folder. Next, go into the `textures` folder and create the an `entity` folder. In the `entity` folder, create a `banner` and `shield` folder. After this, download [this](https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/master/screenshots/banner_template.png) image and rename it to whatever you put in as the `bannerTexture` value (minus the `banneradditions:`), and put it in the `banner` folder. Here is a guide for the template:<br><br>
 <img src="https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/master/screenshots/tutorial_5.png" width="391"><br>
 <br>And here is the guide put onto a banner for reference:<br><br>
 <img src="https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/master/screenshots/tutorial_0.png" width="426">
