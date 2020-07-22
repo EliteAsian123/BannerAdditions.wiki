@@ -16,7 +16,7 @@ Press `Ctrl+F` and search for easier use.
 | stripe_left | ls |
 | stripe_right | rs |
 | stripe_center | cs |
-| stripe_middl | ms |
+| stripe_middle | ms |
 | stripe_downright | drs |
 | stripe_downleft | dls |
 | small_stripes | ss |
