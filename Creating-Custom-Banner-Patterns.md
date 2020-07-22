@@ -4,7 +4,7 @@ For creating custom banner patterns, you'll need to get BannerAdditions if you h
 I also recommend checking out the example resource pack [here](https://github.com/EliteAsian123/BannerAdditions/raw/master/screenshots/ExampleResourcePack%20(UNZIP%20ME!!!).zip), and the example data pack [here](https://github.com/EliteAsian123/BannerAdditions/raw/master/screenshots/ExampleDataPack%20(UNZIP%20ME!!!).zip).
 
 # Registering a Banner Pattern
-First you'll have to create a data pack (you can use the example data pack as a base if you want). After that, create a `data` folder. In the `data` folder, create a `banneradditions` folder. This folder can be named anything you want, but I recommend keeping it as `banneradditions`. In the `banneradditions` folder, create a folder named `banner_patterns`. This folder will contain information about the banner patterns. In the `banner_patterns` folder, create a JSON file. Make sure the name of the JSON file is unique (if it isn't, weird things may happen) and also make sure it ends in `.json`. For this example, I'll create a `test.json` file. Open the JSON file with a text editor (I use [Notepad++](https://notepad-plus-plus.org/)) and put in the following:
+First you'll have to create a data pack (you can use the example data pack as a base if you want). After that, create a `data` folder. In the `data` folder, create a `banneradditions` folder. This folder can be named anything you want, but I recommend keeping it as `banneradditions`. In the `banneradditions` folder, create a folder named `banner_patterns`. This folder will contain information about the banner patterns. In the `banner_patterns` folder, create a JSON file. Make sure the name of the JSON file is unique ([here is a list of already-used names](https://github.com/EliteAsian123/BannerAdditions/wiki/List-of-Used-Names-and-Hashnames)) and also make sure it ends in `.json`. For this example, I'll create a `test.json` file. Open the JSON file with a text editor (I use [Notepad++](https://notepad-plus-plus.org/)) and put in the following:
 ```json
 {
 	"hashname": "test",
@@ -13,7 +13,7 @@ First you'll have to create a data pack (you can use the example data pack as a 
 	"shieldTexture": "banneradditions:test"
 }
 ```
-The `hashname` should be a shortened version of the name of the JSON file. In this case, `test` is already short so I'll just use that (but, for example, in the case of `checkers`, `ch` is used). Just like with the JSON file name, make sure that the `hashname` is completely unique, or weird things will happen. The `bannerTexture` value should be the name of the banner texture (minus the `.png`). Likewise, the `shieldTexture` should be the name of the banner texture (minus the `.png`).<br>
+The `hashname` should be a shortened version of the name of the JSON file. In this case, `test` is already short so I'll just use that (but, for example, in the case of `checkers`, `ch` is used). Just like with the JSON file name, make sure that the `hashname` is completely unique, or weird things will happen ([here is a list of already-used hashnames](https://github.com/EliteAsian123/BannerAdditions/wiki/List-of-Used-Names-and-Hashnames)). The `bannerTexture` value should be the name of the banner texture (minus the `.png`). Likewise, the `shieldTexture` should be the name of the banner texture (minus the `.png`).<br>
 <br>
 Optionally, add an `item` parameter, which should be the id of the pattern item. Currently, BannerAdditions cannot add custom banner pattern items, but you can use any item you want with this.<br>
 <br>
