@@ -54,6 +54,7 @@ Press `Ctrl+F` and search for easier use.
 | base_animated | a_b |
 | base_blinking | a_bb |
 | checker | ch |
+| planks | pla |
 | screws | scr |
 | small_stripes_horizontal | ssh |
 | sword_left | sl |
