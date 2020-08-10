@@ -66,6 +66,7 @@ After you finish that, you are done! If you are running a server, make sure ever
 <br>
 <img src="https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/master/screenshots/tutorial_4.png"><br>
 <br>
-This will also happen if you take off the resource pack, so I recommend that you keep it on after you start using it. If you don't have the data pack installed correctly, the banner patterns won't appear in the loom.<br>
+This will also happen if you take off the resource pack, so I recommend that you keep it on after you start using it. If you don't have the data pack installed correctly, the banner patterns won't appear in the loom.<br><br>
+If you want to advertise your banner pattern(s), [edit this wiki page](https://github.com/EliteAsian123/BannerAdditions/wiki/List-of-Custom-Banner-Patterns)!<br>
 <br>
 If you have any issues, create a issue on the [issues tab](https://github.com/EliteAsian123/BannerAdditions/issues), and I'll help you out as soon as I can!
