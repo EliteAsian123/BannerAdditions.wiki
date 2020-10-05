@@ -21,10 +21,10 @@ After you are finished with that, you are done with the data pack!
 
 # Creating a Banner Pattern Texture
 Next, you'll have to make a resource pack. In the resource pack, create a `assets` folder. In the `assets` folder, create a `banneradditions` folder. Just like before, this folder can be named anything you want, but I recommend keeping it as `banneradditions`. In this folder, create a `lang` and a `textures` folder. Next, go into the `textures` folder and create the an `entity` folder. In the `entity` folder, create a `banner` and `shield` folder. After this, download [this](https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/1.16.2/screenshots/banner_template.png) image and rename it to whatever you put in as the `bannerTexture` value (minus the `banneradditions:`), and put it in the `banner` folder. Here is a guide for the template:<br><br>
-<img src="https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/1.16.2/screenshots/tutorial_5.png" width="391"><br>
+<img src="https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/files/images/tutorial_5.png" width="391"><br>
 <br>And here is the guide put onto a banner for reference:<br><br>
-<img src="https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/1.16.2/screenshots/tutorial_0.png" width="426">
-<img src="https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/1.16.2/screenshots/tutorial_1.png"><br>
+<img src="https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/files/images/tutorial_0.png" width="426">
+<img src="https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/files/images/tutorial_1.png"><br>
 <br>
 Now, use the template to create your banner pattern. Make sure it doesn't include color, as Minecraft will color the pattern for different dye colors. However, for this example I will use colors for demonstration purposes.<br>
 <br>
@@ -32,11 +32,11 @@ For the shield texture, use [this](https://raw.githubusercontent.com/EliteAsian1
 <br>
 Once you are done that, the banner pattern should appear in the loom:<br>
 <br>
-<img src="https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/1.16.2/screenshots/tutorial_2.png"><br>
+<img src="https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/files/images/tutorial_2.png"><br>
 <br>
 If you added an item parameter in the JSON file, that should work as well!<br>
 <br>
-<img src="https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/1.16.2/screenshots/tutorial_3.png">
+<img src="https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/files/images/tutorial_3.png">
 
 # Localization!
 You may notice that when applying a pattern, the description of the banner is weird. This is because you didn't tell Minecraft what the banner pattern is called in English! In the `lang` folder of your resource pack, create a file named `en_us.json`. Open the file and add the following:
@@ -64,7 +64,7 @@ This looks complicated, but if you look at it, it is basically the same thing ov
 <br>
 After you finish that, you are done! If you are running a server, make sure everyone has the resource pack or things like this will happen:<br>
 <br>
-<img src="https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/1.16.2/screenshots/tutorial_4.png"><br>
+<img src="https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/files/images/tutorial_4.png"><br>
 <br>
 This will also happen if you take off the resource pack, so I recommend that you keep it on after you start using it. If you don't have the data pack installed correctly, the banner patterns won't appear in the loom.<br><br>
 If you want to advertise your banner pattern(s), [edit this wiki page](https://github.com/EliteAsian123/BannerAdditions/wiki/List-of-Custom-Banner-Patterns)!<br>
