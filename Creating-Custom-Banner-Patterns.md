@@ -67,6 +67,7 @@ After you finish that, you are done! If you are running a server, make sure ever
 <img src="https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/files/images/tutorial_4.png"><br>
 <br>
 If you are running a server, you can make it easier by adding a default resource pack. Simply go into your `server.properties` file and go to the line where it says `resource-pack=`. Then, put a download link of your resource pack (you can upload it to CurseForge or use Dropbox or Google Drive) right after the `=`, without a space.<br><br>
+If you want to make your world more portable, you can zip up your resource pack and put it directly into the world's folder. This will make it so the resource pack is automatically equipped when you enter the world.<br><br>
 If you want to advertise your banner pattern(s), [edit this wiki page](https://github.com/EliteAsian123/BannerAdditions/wiki/List-of-Custom-Banner-Patterns)!<br>
 <br>
 If you have any issues, create a issue on the [issues tab](https://github.com/EliteAsian123/BannerAdditions/issues), and I'll help you out as soon as I can!
