@@ -1,5 +1,5 @@
 # Requirements
-For creating custom banner patterns, you'll need to get BannerAdditions if you haven't all ready, you will need some experience on creating resource packs and data packs for Minecraft, some knowledge on JSON, and a painting/pixel art software that supports transparency (I use [Krita](https://krita.org/en/), but people also use [Paint.net](https://www.getpaint.net/)).<br>
+For creating custom banner patterns, you'll need to get BannerAdditions if you haven't all ready, you will need some experience on creating resource packs and data packs for Minecraft, some knowledge on JSON, and a painting/pixel art software that supports transparency (I use [Krita](https://krita.org/en/), but people also use [Paint.net](https://www.getpaint.net/) and [GIMP](https://www.gimp.org/)).<br>
 <br>
 I also recommend checking out the example resource pack [here](https://github.com/EliteAsian123/BannerAdditions/blob/files/examples/ExampleResourcePack%20(UNZIP%20ME!!!).zip?raw=true), and the example data pack [here](https://github.com/EliteAsian123/BannerAdditions/blob/files/examples/ExampleDataPack%20(UNZIP%20ME!!!).zip?raw=true).
 
@@ -66,7 +66,7 @@ After you finish that, you are done! If you are running a server, make sure ever
 <br>
 <img src="https://raw.githubusercontent.com/EliteAsian123/BannerAdditions/files/images/tutorial_4.png"><br>
 <br>
-This will also happen if you take off the resource pack, so I recommend that you keep it on after you start using it. If you don't have the data pack installed correctly, the banner patterns won't appear in the loom.<br><br>
+If you are running a server, you can make it easier by adding a default resource pack. Simply go into your `server.properties` file and go to the line where it says `resource-pack=`. Then, put a download link of your resource pack (you can upload it to CurseForge or use Dropbox or Google Drive) right after the `=`, without a space.<br><br>
 If you want to advertise your banner pattern(s), [edit this wiki page](https://github.com/EliteAsian123/BannerAdditions/wiki/List-of-Custom-Banner-Patterns)!<br>
 <br>
 If you have any issues, create a issue on the [issues tab](https://github.com/EliteAsian123/BannerAdditions/issues), and I'll help you out as soon as I can!
